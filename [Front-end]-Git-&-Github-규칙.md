@@ -39,4 +39,18 @@
 ### 약속
 
 - 에러가 나는 지 확인 한 후 commit, PR 합니다.
-- 이어서 쓸 예정😇
+
+### commit rules
+- add : asset 추가... 하는경우 (이미지 파일)
+- feat : 새로운 기능 추가, view 포함
+- edit : 코드를 수정한경우 (fix가 아님)
+- fix : 버그 수정
+- docs : 문서 수정 (readme)
+- style :  css style code 수정
+- refactor : 코드 리팩토링
+- upstream merge :
+- PR
+- test : 테스트 코드, 리팩토링 테스트 코드 추가
+- chore : 빌드 업무 수정, 패키지 매니저 수정
+
+
