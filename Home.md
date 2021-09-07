@@ -1,3 +1,5 @@
+<br />
+
 ## 👩🏻‍🎓👨🏻‍🎓 프론트엔드 팀원 소개
 
 ### Front-end
@@ -11,5 +13,7 @@
   - github : https://github.com/with-key
   - 역할 : JWT(로그인, 로그인 유지) / 유저 접근 권한 설정 / 칸반보드(버킷, 카드, TODO) / 메인-대시보드 / 반응형 웹 구현 등
 
+<br />
+
 ### 프론트엔드 구조
-![](https://ibb.co/0ZvSC5H)
+<img src="http://drive.google.com/uc?export=view&id=1p5YlFDRxEluuWrDPLmRMZ2whZjKYKxPK" width="800px" alt="프론트엔드 구조" />
