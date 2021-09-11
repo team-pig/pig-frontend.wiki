@@ -1,4 +1,4 @@
-# 어디서나 사용가능한 Confirm 커스텀 모달을 구현하려면?
+## 어디서나 사용가능한 Confirm 커스텀 모달을 구현하려면?
 ### window.confirm() 기능은 그대로!
 - 구현 계획 : window.confirm()처럼 확인 누르면 true, 취소 누르면 false를 반환하는 커스텀이 가능한 Confirm Modal 만들기
 - 구현 방법 : promise와 callback 이용하여 true, false를 받은 이후 액션 실행하도록 만들기
